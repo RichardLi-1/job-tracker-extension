@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Capture</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Capture job</h1>
+        <p class="sub" id="source">Open a posting, then read the page.</p>
+      </div>
+      <button id="options" type="button" class="link">Options</button>
+    </header>
+
+    <div id="grad-flag" class="grad-flag" hidden></div>
+
+    <div id="visa-flag" class="visa-flag" hidden></div>
+
+    <div id="sheet-match" class="sheet-match" hidden></div>
+
+    <div id="status" class="status" hidden></div>
+
+    <div class="actions">
+      <button id="read" type="button">Read page</button>
+    </div>
+
+    <form id="form">
+      <label>
+        Role
+        <input id="role" name="role" autocomplete="off" />
+      </label>
+      <label>
+        Company
+        <input id="company" name="company" autocomplete="off" />
+      </label>
+      <label>
+        Referral
+        <input id="referral" name="referral" autocomplete="off" />
+      </label>
+      <label>
+        Req number
+        <input id="reqNumber" name="reqNumber" autocomplete="off" />
+      </label>
+      <label>
+        Login email
+        <input id="loginEmail" name="loginEmail" type="email" autocomplete="email" />
+      </label>
+      <label>
+        Location
+        <input id="location" name="location" autocomplete="off" />
+      </label>
+      <label>
+        Special choice
+        <input id="specialChoice" name="specialChoice" autocomplete="off" />
+      </label>
+      <label>
+        Posting URL
+        <input id="url" name="url" type="url" autocomplete="off" />
+      </label>
+      <label>
+        Job description
+        <textarea id="description" name="description" rows="10"></textarea>
+      </label>
+      <button id="save" type="submit">Save to sheet</button>
+    </form>
+
+    <script src="../visa.js"></script>
+    <script src="../grad.js"></script>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

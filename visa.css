@@ -1,0 +1,19 @@
+::highlight(jc-visa-no) {
+  background-color: #fecaca;
+  color: #7f1d1d;
+}
+
+::highlight(jc-visa-related) {
+  background-color: #fde68a;
+  color: #78350f;
+}
+
+::highlight(jc-grad) {
+  background-color: #e0e7ff;
+  color: #1e1b4b;
+}
+
+::highlight(jc-grad-date) {
+  background-color: #4338ca;
+  color: #ffffff;
+}

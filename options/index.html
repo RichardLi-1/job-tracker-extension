@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Capture options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Job Capture setup</h1>
+      <p class="lead">
+        One-time setup on your existing 2A Co-op Tracker. No Google Cloud project.
+      </p>
+
+      <section>
+        <h2>1. Add the script to your sheet</h2>
+        <ol>
+          <li>Open <strong>2A Co-op Tracker</strong>.</li>
+          <li>Extensions → Apps Script.</li>
+          <li>Delete the stub code. Paste the script. Save.</li>
+          <li>
+            Deploy → New deployment → Web app.<br />
+            Execute as: <strong>Me</strong>. Who has access: <strong>Anyone</strong>.
+          </li>
+          <li>Authorize when asked. Copy the web app URL (it ends in <code>/exec</code>).</li>
+        </ol>
+        <p class="hint">
+          “Anyone” means the URL is a secret. Do not share it.
+          Add a <strong>JD</strong> header in column I if it is missing.
+        </p>
+        <button id="copy-script" type="button" class="ghost">Copy script</button>
+        <p id="copy-status" class="status" hidden></p>
+      </section>
+
+      <form id="form">
+        <label>
+          Web app URL
+          <input
+            id="webAppUrl"
+            name="webAppUrl"
+            placeholder="https://script.google.com/macros/s/…/exec"
+          />
+        </label>
+        <label>
+          Sheet tab name <span>(leave blank to use the first tab)</span>
+          <input id="sheetName" name="sheetName" placeholder="Sheet1" />
+        </label>
+        <label>
+          Default login email
+          <input id="defaultEmail" name="defaultEmail" type="email" />
+        </label>
+        <button type="submit">Save settings</button>
+        <p id="status" class="status" hidden></p>
+      </form>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

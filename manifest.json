@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Job Capture",
-  "version": "0.1.0",
+  "version": "0.4.0",
   "description": "Capture a job posting, save the full description to Drive, and append a row to your tracker sheet.",
   "icons": {
     "16": "icons/icon16.png",
@@ -26,10 +26,11 @@
   "content_scripts": [
     {
       "matches": ["https://*/*", "http://*/*"],
-      "js": ["extractors.js", "content.js"],
+      "js": ["visa.js", "grad.js", "extractors.js", "content.js", "visa-highlight.js"],
+      "css": ["visa.css"],
       "run_at": "document_idle"
     }
   ],
-  "permissions": ["identity", "storage", "sidePanel", "scripting", "tabs"],
+  "permissions": ["storage", "sidePanel", "scripting", "tabs"],
   "host_permissions": ["https://*/*", "http://*/*"]
 }
